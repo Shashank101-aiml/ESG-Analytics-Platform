@@ -1,16 +1,11 @@
 ESG Intelligence Platform
-
 An AI-powered ESG analytics and reporting platform that helps organizations collect, analyze, and visualize Environmental, Social, and Governance (ESG) metrics.
-
 The system ingests sustainability data from multiple sources, processes ESG indicators, and generates analytics dashboards and automated reports to help companies track sustainability performance and compliance.
 
 Problem
 
 Many organizations struggle to measure and monitor ESG performance because sustainability data is:
-
-scattered across multiple systems
-
-difficult to quantify
+scattered across multiple systems difficult to quantify
 
 hard to standardize for reporting
 
@@ -76,29 +71,17 @@ Automated ESG report generation
 System Architecture
 
 Data Sources
-
 ↓
-
 Data Ingestion Pipeline
-
 ↓
-
 Data Processing & ESG Metric Extraction
-
 ↓
-
 Machine Learning Models
-
 ↓
-
 Analytics Engine
-
 ↓
-
 API Layer
-
 ↓
-
 Dashboard & Reporting Interface
 
 Tech Stack
@@ -106,33 +89,20 @@ Tech Stack
 Backend
 
 Python
-
-FastAPI / Flask
-
+FastAPI 
 Pandas
-
 Scikit-learn
-
 Data Processing
-
 ETL pipelines
-
 ESG metric extraction
-
 data cleaning and transformation
 
 Frontend
 
 React / Next.js
-
 Chart.js / D3.js
-
 interactive dashboards
-
 Infrastructure
-
 Docker
-
 cloud deployment ready
-
 REST APIs
