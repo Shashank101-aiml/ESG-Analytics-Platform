@@ -1,4 +1,4 @@
-ESG Intelligence Platform
+ESG Intelligence Platform(HFT Inclusion soon)
 
 An AI-powered ESG analytics and reporting platform that helps organizations collect, analyze, and visualize Environmental, Social, and Governance (ESG) metrics.
 
